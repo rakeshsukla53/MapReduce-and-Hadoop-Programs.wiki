@@ -1,3 +1,13 @@
 Welcome to the MapReduce-and-Hadoop-Programs wiki!
 
 I will be writing down all the concepts of Hadoop and MapReduce
+
+1 - Big Data is a very broad term and it actually means a very big data sets. 
+Big data is a broad term for data sets so large or complex that traditional data processing applications are inadequate. Challenges include analysis, capture, curation, search, sharing, storage, transfer, visualization, and information privacy. The term often refers simply to the use of predictive analytics or other certain advanced methods to extract value from data, and seldom to a particular size of data set
+
+2- **Why the traditional features are failing**. Relational database management systems and desktop statistics and visualization packages often have difficulty handling big data. The work instead requires "massively parallel software running on tens, hundreds, or even thousands of servers".[12] What is considered "big data" varies depending on the capabilities of the users and their tools, and expanding capabilities make Big Data a moving target. 
+
+3- Let's take this example <https://www.pinterest.com/pin/429953095652375710/> this is a weblog from the netflix server. You can see from where the request is coming and how to process it. You could also see how the process this data and get some really cool insights about it. Just think of phone data, website logs , medicine. Any kind of datasets which you can found and you can analyze it.
+
+**Extremely Important** : How will you consider this data is a big data? How will you consider big data is a very subjective thing. Generally we have a data sets which cannot be processed in a single machine is called as big data.
+**What are the challenges faced by Big Data** : Sometimes the data is created fast and data is coming from so many different sources that it becomes really difficult to first convert into a particular form and analyze.
