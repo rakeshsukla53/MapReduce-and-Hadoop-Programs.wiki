@@ -74,6 +74,11 @@ If you want to transfer the files back and forth from the MapReduce <https://doc
  - Configure a Standby Namenode
  - Make sure the namenode node is running on high end hardware
 
+6- The hadoop block size is always set to default to 64MB because huge number of blocks will certainly put a lot of burden on the namenode and then there will too many mapper functions to process each block.
+
+7- What's the relationship between mapper and reducer function <https://www.pinterest.com/pin/429953095652380908/> 
+
+8- 
 
 
 
