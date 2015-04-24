@@ -59,6 +59,12 @@ How to run the map reduce job on the hadoop cluster. **The commands to run it is
 
 # hs {mapper script} {reducer script} {input_file} {output directory}
 
+**The hadoop commands to run the file**
+<https://www.pinterest.com/pin/429953095652377445/>
+
+If you want to transfer the files back and forth from the MapReduce <https://docs.google.com/document/u/0/d/1MZ_rNxJhR4HCU1qJ2-w7xlk2MTHVqa9lnl_uj-zRkzk/pub> 
+
+
 
 
 
