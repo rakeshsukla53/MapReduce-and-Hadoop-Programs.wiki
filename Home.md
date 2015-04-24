@@ -51,6 +51,16 @@ MAPREDUCE:
 
 Mapreduce is fairly a simple process <https://www.pinterest.com/pin/429953095652377367/> You could see the image for quick understanding.
 
+Mapreduce quick understanding <https://www.pinterest.com/pin/429953095652377385/>
+
+How to run the map reduce job on the hadoop cluster. **The commands to run it is**
+
+**RUNNING A MAPREDUCE JOB WITH THE VM ALIAS**
+
+# hs {mapper script} {reducer script} {input_file} {output directory}
+
+
+
 
 
 
