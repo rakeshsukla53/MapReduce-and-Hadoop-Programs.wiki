@@ -101,7 +101,11 @@ output - where the file will be saved after the output directory
 
 11 - Hadoop job tracker 50030(port)
 
-12 - 
+12 - Hadoop automatically sort and shuffle the data before sending it to the reducer function. 
+
+**head -50 purchase.txt | ./mapper.py | sort | /.reducer.py** we don't have to write any sorting command in the reducer function.
+
+13- ## It is extremely important to note down the key because suppose the question is what for the highest individual sale for each separate store ..so here the the **KEY WILL BE STORE AND ITEM BOTH**
 
 
 
