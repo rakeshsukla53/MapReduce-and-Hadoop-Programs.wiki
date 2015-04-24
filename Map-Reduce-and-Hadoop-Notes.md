@@ -64,6 +64,15 @@ How to run the map reduce job on the hadoop cluster. **The commands to run it is
 
 If you want to transfer the files back and forth from the MapReduce <https://docs.google.com/document/u/0/d/1MZ_rNxJhR4HCU1qJ2-w7xlk2MTHVqa9lnl_uj-zRkzk/pub> 
 
+**Some of the property of Hadoop**
+1- HDFS replicates data for reliability
+2- It replicates three times
+3- To store 100tb of data you would need 300tb of data of raw disk space.
+4- If any of the cluster fails then hadoop will automatically replicate any blocks which were stored on that node.
+5- # **Namenode is an important node in the whole cluster so failure of this block will result in complete failure so some precautions need to be taken** 
+ - Configure the namenode to store its metadata in a second location using NFS
+ - Configure a Standby Namenode
+ - Make sure the namenode node is running on high end hardware
 
 
 
