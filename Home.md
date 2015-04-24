@@ -27,6 +27,48 @@ Not everyone knows programming so in Pig and Hive you can write SQL type queries
 - Volume (The volume of the data)
 - Variety (Variety of the data)
 
+5- Some of the important property of Big Data Hadoop <https://www.pinterest.com/pin/429953095652377040/>
+
+6- One of the coolest thing about Hadoop is that you can store any kind of data here. It can be XML, JSON or anything.
+
+HDFS - This is called as Hadoop Distributed File System
+
+If you wondering how the files get saved on HDFS is shown in this figure <https://www.pinterest.com/pin/429953095652377120/>. It is initially divided into multiple chunks and then we map it into the cluster.
+
+If one of our nodes fail in the cluster then we will be missing a lot of data. **that is why Hadoop replicates three times whatever is saved on the nodes so that we cannot miss the data**
+
+7- Okay there is namenode in the hadoop cluster which takes care of all such things but what if the namenode fails? <https://www.pinterest.com/pin/429953095652377210/> in this image you can see if the namenode fails data cannot be accessed again.
+
+8- There cannot be a single point of failure as in the Namenode so there are various techniques to do that. Single point of failure is not a option 
+
+<https://www.pinterest.com/pin/429953095652377270/> this is how namenode failure is handled now.
+
+9- **Hadoop virtual VM instruction** <https://docs.google.com/document/d/1v0zGBZ6EHap-Smsr3x3sGGpDW-54m82kDpPKC2M6uiY/edit> 
+
+10- **Hadoop commands** <http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/>
+
+MAPREDUCE:
+
+Mapreduce is fairly a simple process <https://www.pinterest.com/pin/429953095652377367/> You could see the image for quick understanding.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
