@@ -22,6 +22,13 @@ Hadoop:
 
 Not everyone knows programming so in Pig and Hive you can write SQL type queries to analyze the data. MR in the figure refers to MapReduce and the SQL queries gets converted to the Map reduce type programs and which can be used to access the HDFS server and process the data.
 
+4- **Which is your three big dimensions of Big Data ?**
+- Velocity( The speed at which the data you are generating ) 
+- Volume (The volume of the data)
+- Variety (Variety of the data)
+
+
+
 
 
 
