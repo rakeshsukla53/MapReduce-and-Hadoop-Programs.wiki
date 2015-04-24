@@ -87,6 +87,11 @@ Before passing the values to the function **head -50 purchase.txt > testfile.txt
 
 10 - **COMMAND TO USE** --> hs mapper.py reducer.py input output
 
+**VERY IMPORTANT -- before running the hadoop command you need to put the mapper and reducer function in the HDFS folder and only after that you can use the mapper and reducer function**
+
+hadoop fs -put purchase.txt **it will the file into the hdfs cluster**
+hadoop fs -ls (this command is used to check how many files are there in the hdfs cluster)
+
 input - it is name of the input directory
 output - where the file will be saved after the output directory
 
