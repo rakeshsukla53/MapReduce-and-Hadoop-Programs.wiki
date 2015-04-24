@@ -105,7 +105,9 @@ output - where the file will be saved after the output directory
 
 **head -50 purchase.txt | ./mapper.py | sort | /.reducer.py** we don't have to write any sorting command in the reducer function.
 
-13- ## It is extremely important to note down the key because suppose the question is what for the highest individual sale for each separate store ..so here the the **KEY WILL BE STORE AND ITEM BOTH**
+13- ## It is extremely important to note down the key because suppose the question is what for the highest individual sale for each separate store ..so here the the **KEY WILL BE STORE AND ITEM BOTH**. 
+
+14 - head -100 purchase.txt | ./mapper.py | sort | ./reducer.py 
 
 
 
