@@ -92,6 +92,10 @@ Before passing the values to the function **head -50 purchase.txt > testfile.txt
 hadoop fs -put purchase.txt **it will the file into the hdfs cluster**
 hadoop fs -ls (this command is used to check how many files are there in the hdfs cluster)
 
+<https://www.pinterest.com/pin/429953095652382311/> **the commands if you want to navigate the input folder
+
+hadoop fs -cat output1/part-00000 | less **if you want to view the contents of the file**(it is the hadoop command)
+
 input - it is name of the input directory
 output - where the file will be saved after the output directory
 
