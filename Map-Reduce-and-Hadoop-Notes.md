@@ -83,6 +83,8 @@ If you want to transfer the files back and forth from the MapReduce <https://doc
 9- ** how to pass the values to the mapper and reducer function. Sort is used 
 https://www.pinterest.com/pin/429953095652381219/ ** It is always a good habit to first test the data on the command line and then we can pass through reduce
 
+Before passing the values to the function **head -50 purchase.txt > testfile.txt**
+
 10 - **COMMAND TO USE** --> hs mapper.py reducer.py input output
 
 input - it is name of the input directory
