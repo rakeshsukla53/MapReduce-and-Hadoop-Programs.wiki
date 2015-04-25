@@ -109,6 +109,9 @@ output - where the file will be saved after the output directory
 
 14 - head -100 purchase.txt | ./mapper.py | sort | ./reducer.py 
 
+15- 
+
+
 
 
 
