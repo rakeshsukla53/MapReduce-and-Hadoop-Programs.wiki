@@ -26,6 +26,8 @@ Combiners are extremely important because it improves the overall efficiency of 
 **3- Structural Patterns**
 - Combining data sets
 
+**https://www.pinterest.com/pin/429953095652402084/** If you can categorize your hadoop problem into one of the following three categories then it is really easy to take a first step and write the map reduce programs.
+
 
 
 
