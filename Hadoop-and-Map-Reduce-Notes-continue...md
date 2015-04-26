@@ -18,9 +18,10 @@ Random Sampling
 - Index
 
 Find count , max/min , first and last, mean
-
 Reverse Index .
 It really helps in searching
+Data is spread out across the datanodes.** https://www.pinterest.com/pin/429953095652401912/ **
+Combiners are extremely important because it improves the overall efficiency of the whole hadoop. If you can combine your results then the reducer has to work on a very small data set.
 
 **3- Structural Patterns**
 - Combining data sets
